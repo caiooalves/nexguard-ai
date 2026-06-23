@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexGuard AI</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Inter,Arial,sans-serif;
+background:#f7f8fc;
+color:#222;
+line-height:1.7;
+}
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 8%;
+background:rgba(10,15,35,.92);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.logo{font-size:1.4rem;font-weight:700;color:#fff}
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px;
+background:linear-gradient(135deg,#081126,#16244f,#2a3473);
+color:white;
+}
+.hero h1{
+font-size:clamp(2.8rem,6vw,5rem);
+max-width:1000px;
+margin-bottom:20px;
+}
+.hero p{
+max-width:800px;
+margin:auto;
+font-size:1.1rem;
+opacity:.9;
+}
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 30px;
+background:#4d6fff;
+color:#fff;
+text-decoration:none;
+border-radius:999px;
+}
+.container{max-width:1200px;margin:auto;padding:90px 20px}
+h2{
+font-size:2.4rem;
+margin-bottom:30px;
+color:#3246a8;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+}
+.card{
+background:white;
+padding:25px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+text-align:center;
+}
+.stat{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+.stat h3{
+font-size:3rem;
+color:#3246a8;
+}
+.timeline{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:500px;
+margin:auto;
+}
+.step{
+background:white;
+padding:18px;
+border-left:5px solid #3246a8;
+border-radius:12px;
+}
+footer{
+background:#0f1428;
+color:white;
+padding:40px;
+text-align:center;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">NexGuard AI</div>
+<div>
+<a href="#problema">Problema</a>
+<a href="#impacto">Impacto</a>
+<a href="#solucao">Solução</a>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>Impactos Negativos do Uso Automatizado da IA</h1>
+<p>
+Como a dependência excessiva de ferramentas de IA pode gerar débito técnico,
+vulnerabilidades de segurança e comprometer a qualidade dos sistemas.
+</p>
+<a href="#problema" class="btn">Explorar Conteúdo</a>
+</div>
+</section>
+
+<section id="problema" class="container">
+<h2>O Problema</h2>
+<div class="grid">
+<div class="card">Dependência excessiva da IA reduz o aprendizado técnico.</div>
+<div class="card">Vulnerabilidades de segurança podem passar despercebidas.</div>
+<div class="card">Código gerado sem revisão cria riscos futuros.</div>
+<div class="card">Dificuldade de manutenção e evolução do sistema.</div>
+</div>
+</section>
+
+<section class="container">
+<h2>Como Esses Problemas Acontecem</h2>
+<div class="grid">
+<div class="card">
+<h3>O que a IA faz bem</h3>
+<p>Automatiza tarefas, acelera desenvolvimento e corrige erros simples.</p>
+</div>
+<div class="card">
+<h3>Onde ela falha</h3>
+<p>Nem sempre entende contexto, arquitetura e manutenção de longo prazo.</p>
+</div>
+</div>
+</section>
+
+<section class="container">
+<h2>O Débito Técnico</h2>
+<div class="timeline">
+<div class="step">Código gerado rapidamente</div>
+<div class="step">Ausência de boas práticas</div>
+<div class="step">Sistema difícil de manter</div>
+<div class="step">Aumento de falhas e retrabalho</div>
+<div class="step">Maior custo no futuro</div>
+</div>
+</section>
+
+<section id="impacto" class="container">
+<h2>Impacto Financeiro</h2>
+<div class="stats">
+<div class="stat">
+<h3>10x</h3>
+<p>Mais caro corrigir problemas em produção.</p>
+</div>
+<div class="stat">
+<h3>40%</h3>
+<p>Aumento médio nos custos de manutenção.</p>
+</div>
+<div class="stat">
+<h3>4.5x</h3>
+<p>Retorno potencial ao investir em supervisão e treinamento.</p>
+</div>
+</div>
+</section>
+
+<section class="container">
+<h2>A Nova Engenharia de IA</h2>
+<div class="grid">
+<div class="card"><strong>Direção</strong><br>Definir objetivos e contexto claros.</div>
+<div class="card"><strong>Supervisão</strong><br>Validar resultados gerados pela IA.</div>
+<div class="card"><strong>Governança</strong><br>Aplicar segurança e conformidade.</div>
+</div>
+</section>
+
+<section id="solucao" class="container">
+<h2>Solução</h2>
+<div class="grid">
+<div class="card">Diagnóstico de riscos e vulnerabilidades.</div>
+<div class="card">Implementação de processos seguros.</div>
+<div class="card">Treinamento de equipes.</div>
+<div class="card">Monitoramento contínuo.</div>
+</div>
+</section>
+
+<footer>
+<p>© NexGuard AI — Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
